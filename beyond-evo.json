@@ -1,0 +1,10 @@
+{
+    "file_format_version": "1.0.0",
+    "api_layer": {
+        "name": "XR_APILAYER_BEYOND_EVO",
+        "library_path": "./beyond-evo.dll",
+        "api_version": "1.0",
+        "implementation_version": "1",
+        "description": "BEYOND-EVO Dynamic Foveated Rendering layer for Assetto Corsa EVO"
+    }
+}

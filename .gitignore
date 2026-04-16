@@ -1,0 +1,75 @@
+# ── Build & Output Directories ───────────────────────────────────────────────
+build/
+out/
+bin/
+lib/
+
+# Visual Studio multi-config output folders
+x64/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# ── Compiled Object Files ─────────────────────────────────────────────────────
+*.obj
+*.o
+*.tlog
+*.lastbuildstate
+
+# ── Binaries & Libraries ──────────────────────────────────────────────────────
+*.lib
+*.dll
+*.exp
+*.ilk
+*.exe
+
+# ── Debug Symbols ─────────────────────────────────────────────────────────────
+*.pdb
+*.iobj
+*.ipdb
+
+# ── Compiled Shaders (keep .hlsl sources, ignore .cso outputs) ───────────────
+*.cso
+
+# ── IDE Files ─────────────────────────────────────────────────────────────────
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# VS Code — ignore workspace-local state but keep shared config files
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# ── System Files ──────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+
+# ── Project-Specific ──────────────────────────────────────────────────────────
+# Runtime logs
+*.log
+
+# Personal config — commit beyond-evo.ini.example instead
+beyond-evo.ini
+
+# Temp / backup
+*.tmp
+*.bak
+
+# ── Kiro ──────────────────────────────────────────────────────────────────────
+# Ignore the entire .kiro folder by default
+.kiro/
+
+# Keep specs, steering, and skills
+!.kiro/specs/
+!.kiro/steering/
+!.kiro/skills/
+
+# Drop local settings even inside kept folders
+.kiro/**/mcp.json
+.kiro/logs/
+.kiro/state/
